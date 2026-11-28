@@ -3,3 +3,7 @@ dist/
 tools/
 .preview-all/
 .DS_Store
+.claude/hooks/guard.log
+.claude/hooks/UNLOCK
+.claude/settings.local.json
+__pycache__/
