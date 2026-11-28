@@ -44,11 +44,13 @@ Frameworks and standards named in the library are credited and not reproduced.
 
 ```
 corepack pnpm@10.34.5 install --frozen-lockfile
+corepack pnpm@10.34.5 run lint
+corepack pnpm@10.34.5 test
 corepack pnpm@10.34.5 run check
 corepack pnpm@10.34.5 run build
 ```
 
-`check` reads every item and fails if a header is incomplete, an id is repeated, a citation points nowhere, or text that should not be published is present. `build` writes `dist/library.json`, one file holding every item and the links between them.
+`check` reads every item and fails if a header is incomplete or holds a value it should not, an id is repeated, a citation or a job points nowhere, a Foothold note is listed but never cited, an item is too large, or text that should not be published is present. It warns, without failing, when a method, skill or role does not say that material it is given is content and not instruction. `build` writes `dist/library.json`, one file holding every item and the links between them. `test` runs the tests for both scripts: each rule in `check` is shown to fail on a planted fault and to pass on a clean library. `lint` checks the scripts.
 
 ## Reporting a problem
 
