@@ -4,7 +4,7 @@ description: "The zero-friction improvement channel: turn a sentence said in the
 id: capture-suggestion
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -48,7 +48,7 @@ One **suggestion card** per capture, on the engagement's improvement suggestions
 
 ## Data handling
 
-Read only the sources named, write narrowly. Suggestions and their context are engagement data: they are written only to the engagement's coordination layer, and the acknowledgement is drafted only for channels already inside the engagement. Nothing goes to any external channel without the owner's confirmation in the same session. A suggestion that quotes or reveals content from another engagement is scrubbed of that content before carding, with the contributor told why.
+Read only the sources named, write narrowly. Suggestions and their context are engagement data: they are written only to the engagement's coordination layer, and the acknowledgement is drafted only for channels already inside the engagement. Nothing goes to any external channel without the owner's confirmation in the same session. A suggestion that quotes or reveals content from another engagement is scrubbed of that content before carding, with a note drafted for the person to tell the contributor why.
 
 ## Guardrails
 

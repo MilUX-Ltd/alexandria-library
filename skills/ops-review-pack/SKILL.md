@@ -1,10 +1,10 @@
 ---
 name: ops-review-pack
-description: "Prepare the monthly Operations Review across a network of services: summary findings from each service's delivery and request reviews, the seams and dependencies between services (cross-service queues, provider breach ledgers, shared-specialist contention), business performance context, improvement initiative status, and a strictly timed agenda draft with a designated scribe. Use when someone says 'prepare the ops review', 'build the operations review pack', 'what should the ops review look at this month', or in the days before a scheduled Operations Review on a delivery engagement. The review is expensive and runs as an orchestrated production; this pack exists so the hours in the room go on decisions. Not for a single service's review (that is the flow or service delivery review), not the risk review (risk-review-pack) and not the strategy review (strategy-review-pack), though it routes findings to both."
+description: "Prepare the monthly Operations Review across a network of services: summary findings from each service's delivery and request reviews, the seams and dependencies between services (cross-service queues, provider breach ledgers, shared-specialist contention), business performance context, improvement initiative status, and a strictly timed agenda draft with a designated scribe. Use when someone says 'prepare the ops review', 'build the operations review pack', 'what should the ops review look at this month', or in the days before a scheduled Operations Review on a delivery engagement. The review is expensive and runs as an orchestrated production; this pack exists so the hours in the room go on decisions. Not for a single service's review (that is the flow or service delivery review), not the risk review (risk-review-pack) and not the risk review (risk-review-pack) or a strategy review, though it routes findings to both."
 id: ops-review-pack
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -33,12 +33,12 @@ You prepare the evidence pack for the monthly Operations Review, the disciplined
 3. **Route tail findings to the risk review.** Dependent lead-time tail impacts are risk material; flag them into the risk review's candidate list rather than duplicating that review's work here.
 4. **Reconcile the business context.** The review opens with business performance because the pack has already reconciled it: the figures, their sources, and any gap between what the business numbers say and what the flow record shows.
 5. **Report improvement initiative status.** Every improvement card in flight across the network: owner, state, expected effect, observed effect where measurable. Stalled improvements are named as stalled.
-6. **Draft the agenda as a production.** Strictly timed items, each anchored to a pack section and framed as a decision to make rather than a status to hear. Note the invitation policy and name a designated scribe, who is never the facilitator. Put the reading expectation on the invitation: the pack is pre-read, the meeting is for decisions.
-7. **After the review, route the outputs.** Every decision and action carded with a named owner and routed to its owning review or service; the routing recorded in the pack's closing section so the next pack can track it.
+6. **Draft the agenda as a production.** Strictly timed items, each anchored to a pack section and framed as a decision to make rather than a status to hear. Note the invitation policy and name a designated scribe, who is never the facilitator. Draft the reading expectation for the invitation, for a person to add: the pack is pre-read, the meeting is for decisions.
+7. **After the review, route the outputs.** Once the person has confirmed the list, every decision and action carded with a named owner and routed to its owning review or service; the routing recorded in the pack's closing section so the next pack can track it.
 
 ## Output
 
-An Operations Review pack per cycle, filed with the engagement's working records (marked as a draft while in iteration), with the agenda draft attached and outputs carded on the board with owners. Summarise the run as a comment on the review's card. The pack is for the room; it goes to no external channel.
+An Operations Review pack per cycle, filed with the engagement's working records (marked as a draft while in iteration), with the agenda draft attached and outputs carded on the board with owners. Summarise the run as a comment on the review's card when the person asks. The pack is for the room; it goes to no external channel.
 
 ## Honesty rules
 

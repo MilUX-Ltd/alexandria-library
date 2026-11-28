@@ -4,7 +4,7 @@ description: "Run the incident and vulnerability handling procedure for a produc
 id: incident-response
 kind: skill
 group: "Agentic Engineering"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "MilUX's agentic engineering practice"
 ---
@@ -24,7 +24,7 @@ Incidents are rare, which is exactly why the procedure is a skill: the written s
 2. **Triage.** Three questions, answered with what is known now and revised as facts arrive:
    - What is affected: product, function, data?
    - Who is affected: the organisation only, a client, the public?
-   - Is personal data involved? This starts the UK GDPR clock. Assess immediately; if the breach is notifiable, the Information Commissioner's Office is told within 72 hours of becoming aware.
+   - Is personal data involved? This starts the UK GDPR clock. Assess immediately. If the organisation is the controller and the breach is notifiable, the Information Commission (still known as the ICO) is told without undue delay and, where feasible, within 72 hours of becoming aware, with reasons if later. If the organisation is processing the data for a client, the client is told without undue delay and decides on the report. If the breach is likely to result in a high risk to people, they are told too (UK GDPR Article 34).
 
    Set the severity. **S1:** production down, a breach in progress, or personal data exposed. **S2:** a confirmed vulnerability not yet exploited, or a major function broken with no workaround. **S3:** degraded with a workaround, or a low-severity vulnerability. S1 goes ahead of all other work, one at a time, with the reason recorded.
 
@@ -38,6 +38,7 @@ Incidents are rare, which is exactly why the procedure is a skill: the written s
 4. **Notify, by draft.** Draft, never send:
    - **The client notification:** what happened, what is affected, what is being done, when the next update comes. Honest, plain and scrubbed: only this client's facts, nothing from any other client or piece of work, checked line by line before it goes to the responsible person.
    - **The regulator assessment,** where personal data is involved: what data, whose, the likely consequences, the measures taken; a recommendation of notifiable or not, with reasoning; the 72-hour deadline stated with the time it expires.
+   - **The notice to the people affected,** where the breach is likely to result in a high risk to them: a clear description, the likely consequences, the measures taken and a contact point, unless an Article 34(3) exception applies, with the reasoning recorded.
    - **The acknowledgement to a reporter,** for a disclosure: thanks, the organisation's stated response time met, what happens next. People who report in good faith are treated as allies.
 
 5. **Fix through the normal flow.** The fix is a tracked piece of work with a failing test that shows the problem, through the pipeline and gates like any defect. Urgency moves it faster. It does not skip the gates. For a shipped product the route is patch, re-sign (the releaser's step), notify, and the client redistributes, inside whatever period the organisation has committed to for critical and high issues.
