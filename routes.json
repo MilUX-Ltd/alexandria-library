@@ -1,0 +1,173 @@
+{
+  "_about": "Common jobs and the items to use for each, in order.",
+  "skillOrder": [
+    "new-software-build",
+    "intake-classification",
+    "architecture-discovery",
+    "plan-technical-setup",
+    "draft-compliance-artefacts",
+    "author-spec",
+    "pre-uat-review",
+    "run-uat",
+    "flow-review",
+    "incident-response"
+  ],
+  "routes": [
+    {
+      "id": "start",
+      "name": "You are starting a build with AI agents",
+      "steps": [
+        "agd-0001",
+        "new-software-build",
+        "intake-classification",
+        "architecture-discovery",
+        "plan-technical-setup"
+      ]
+    },
+    {
+      "id": "accept",
+      "name": "Built work needs accepting",
+      "steps": [
+        "author-spec",
+        "agd-0028",
+        "pre-uat-review",
+        "agd-0029",
+        "run-uat"
+      ]
+    },
+    {
+      "id": "safe",
+      "name": "An agent is about to touch your systems",
+      "steps": [
+        "agd-0005",
+        "agd-0027",
+        "agd-0003",
+        "agd-0015",
+        "security-architect"
+      ]
+    },
+    {
+      "id": "before",
+      "name": "Someone wants to build before the problem is clear",
+      "steps": [
+        "pdd-0001",
+        "pdd-0009",
+        "pdd-0011",
+        "product-manager"
+      ]
+    },
+    {
+      "id": "research",
+      "name": "A client asks for user research",
+      "steps": [
+        "ins-0076",
+        "ins-0075",
+        "ins-0074",
+        "pdd-0028",
+        "user-researcher"
+      ]
+    },
+    {
+      "id": "pitch",
+      "name": "A pitch is coming up",
+      "steps": [
+        "pdd-0012",
+        "pdd-0013",
+        "ins-0003",
+        "ins-0004"
+      ]
+    },
+    {
+      "id": "contract",
+      "name": "A contract lands",
+      "steps": [
+        "dfp-0024",
+        "ins-0078",
+        "defence-commercial-contracts"
+      ]
+    },
+    {
+      "id": "incident",
+      "name": "Something breaks in production",
+      "steps": [
+        "agd-0013",
+        "incident-response"
+      ]
+    },
+    {
+      "id": "flow",
+      "name": "Delivery is slow and nobody can say why",
+      "steps": [
+        "dfp-0006",
+        "dfp-0007",
+        "dfp-0010",
+        "dfp-0039",
+        "flow-review"
+      ]
+    },
+    {
+      "id": "security-questions",
+      "name": "A buyer's security team sends questions",
+      "steps": [
+        "cas-0014",
+        "dst-0004",
+        "dst-0007",
+        "security-architect"
+      ]
+    },
+    {
+      "id": "ai-assurance",
+      "name": "The buyer asks how AI-built software is assured",
+      "steps": [
+        "dst-0015",
+        "cas-0013",
+        "cas-0012",
+        "cas-0006"
+      ]
+    },
+    {
+      "id": "human-factors",
+      "name": "The contract asks for human factors",
+      "steps": [
+        "dst-0001",
+        "ins-0002",
+        "dst-0014",
+        "human-factors-engineer"
+      ]
+    },
+    {
+      "id": "safety",
+      "name": "Your software is part of a safety argument",
+      "steps": [
+        "dst-0002",
+        "dst-0010",
+        "safety-case-engineer"
+      ]
+    }
+  ],
+  "does": {
+    "ins-0002": "Drafts the start of a Human Factors Integration Plan from what you say about your programme, and marks what still has to be established.",
+    "ins-0003": "Sorts the claims in a value proposition into evidenced, testable and wishful, and names the cheapest tests.",
+    "ins-0004": "Reads a pitch as the buyer, the investor and the practitioner would, and lists the five hardest questions it will face.",
+    "ins-0074": "Weighs research evidence against the decision it has to carry, and says what would change the answer.",
+    "ins-0075": "Designs a weekly research batch from the conversations your organisation already has, starting with the basis for using each source.",
+    "ins-0076": "Sets up commissioned research in the week before the first session: who controls the data, consent, tools and close-out.",
+    "ins-0078": "Reviews a contract clause by clause, gives an indicative IR35 read, and lists the points to raise before signing.",
+    "new-software-build": "Checks the work has a home, the records have been read and the preflight passes, before any code is written.",
+    "intake-classification": "Classifies the data the work will touch and decides whether cloud AI agents may build it at all.",
+    "architecture-discovery": "Runs the architecture questions as an interview and writes the decision records and the go or no-go.",
+    "plan-technical-setup": "Turns the decided architecture into the ordered list of accounts, hosting and security tasks to do before building.",
+    "draft-compliance-artefacts": "Drafts the privacy policy lines and the data protection assessment rows that the architecture implies.",
+    "author-spec": "Writes the spec for one piece of work and commits its acceptance tests, failing, before the build starts.",
+    "pre-uat-review": "Reviews the built diff against the spec in a fixed order and posts a verdict before acceptance.",
+    "run-uat": "Assembles the acceptance checklist, guides the session and records the outcome. The person accepting makes every call.",
+    "flow-review": "Computes cycle time, queue time and first-time-pass rates from the board's history and writes the monthly review.",
+    "incident-response": "Runs triage, containment and the notification drafts in order. It drafts everything and sends nothing.",
+    "user-researcher": "Acts as a head of user research: plans the research, sets the standards and reads the evidence.",
+    "security-architect": "Acts as a principal security architect: reviews the design and names the risks and the controls.",
+    "defence-commercial-contracts": "Acts as a defence commercial specialist: reads the terms against how defence contracts work.",
+    "product-manager": "Acts as a head of product: frames the problem, the outcome and the measures before a team commits.",
+    "human-factors-engineer": "Acts as a defence human factors engineer: drafts the integration plan, the requirements and the early analysis.",
+    "safety-case-engineer": "Acts as a safety case engineer: structures the claims, the argument and the evidence, and keeps the hazard log honest."
+  }
+}
