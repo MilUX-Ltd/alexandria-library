@@ -3,7 +3,7 @@ id: dpia-screening
 kind: template
 group: "Using AI safely"
 title: "DPIA screening for AI uses"
-version: "0.1.0"
+version: "0.1.1"
 licence: "MIT"
 source: "MilUX's own practice. Drawn up for its AI enablement work with small and mid-sized firms and rewritten for a firm to use on its own."
 sources:
@@ -11,7 +11,7 @@ sources:
   - "ICO guidance on data protection impact assessments"
   - "Data (Use and Access) Act 2025"
   - "UK GDPR Articles 22A to 22D and Article 35"
-reviewed: 2026-11-28
+reviewed: 2026-11-29
 review_by: 2027-05-28
 time_sensitive: true
 ---
@@ -29,7 +29,7 @@ Use this to decide whether a new AI use needs a full data protection impact asse
 
 **Read this first.**
 - The regulator's starting point is that AI use will, in "the vast majority of cases", involve processing likely to result in high risk. So the default answer for AI touching personal data is **do a DPIA**. Screening exists to record the cases where it is genuinely not needed, and why.
-- Since 30 September 2026 the regulator is the Information Commission; its guidance is still at ico.org.uk. The ICO's AI guidance is under review following the Data (Use and Access) Act 2025. Check the current guidance on the day.
+- Since 30 September 2026 the regulator is the Information Commission; its guidance is still at ico.org.uk. The ICO's AI guidance and its DPIA guidance are both under review following the Data (Use and Access) Act 2025. Check the current guidance on the day.
 - This is not legal advice. If Part C sends you to a solicitor or data protection officer, stop there.
 
 ---
@@ -103,6 +103,7 @@ If the answer to 1 is a confident **No**, go to Part C and record "No personal d
 | 15 | Will outputs about people be relied on outside the firm (sent to a client, regulator, court or the person themselves)? | | |
 | 16 | Would it be hard to find, correct or delete a person's data if they asked (memory, logs, vector stores, feedback buttons)? | | |
 | 17 | Is this a new kind of processing for the firm, or a new tool the firm has not assessed before? | | |
+| 18 | Does it track people's location or behaviour, systematically monitor a publicly accessible area on a large scale, use special category data in deciding whether someone gets a product, service or benefit, or could a breach put someone's physical health or safety at risk? | | |
 
 ### B3. Low-risk conditions (all must be true to screen out)
 
@@ -122,9 +123,9 @@ If the answer to 1 is a confident **No**, go to Part C and record "No personal d
 | Result | Decision |
 |---|---|
 | Q1 is No | **No DPIA needed.** Record the reason. Re-screen if the use changes |
-| Q1 is Yes, every Q2 to Q17 is No, and L1 to L6 are all true | **No full DPIA needed.** Record the reason in Part D. This should be the minority of AI uses |
-| Any one of Q2 to Q17 is Yes or Unsure | **Full DPIA required** before processing starts. Use the outline in Part E |
-| Q2, Q4 and Q5 are all Yes (special category data in a solely automated significant decision) | **Full DPIA and refer to your solicitor or data protection officer** before going further. These decisions are restricted under Articles 22A to 22D UK GDPR |
+| Q1 is Yes, every Q2 to Q18 is No, and L1 to L6 are all true | **No full DPIA needed.** Record the reason in Part D. This should be the minority of AI uses |
+| Any one of Q2 to Q18 is Yes or Unsure | **Full DPIA required** before processing starts. This is stricter than the legal minimum, which turns on whether the processing is likely to result in a high risk; the firm chooses the stricter line for AI. Use the outline in Part E |
+| Q4 and Q5 are both Yes, and either the decision rests wholly or partly on special category data or the lawful basis is recognised legitimate interests | **Full DPIA and refer to your solicitor or data protection officer** before going further. Article 22B UK GDPR restricts these decisions |
 | Q4 is Yes and Q5 is Yes | **Full DPIA.** Build in the four safeguards: tell the person, let them make representations, give human intervention, let them contest |
 | Q11 is Yes and the transfer basis is not clear | **Full DPIA**, and confirm the transfer basis (for US providers, check the Data Privacy Framework List). Refer if unclear |
 | A full DPIA leaves high residual risk | **Do not start.** The controller must consult the regulator before processing. Refer to the solicitor or data protection officer |

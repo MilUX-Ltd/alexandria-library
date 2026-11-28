@@ -4,7 +4,7 @@ description: "Prepare any replenishment-shaped meeting (team replenishment, cros
 id: replenishment-prep
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -33,11 +33,11 @@ On the meeting's cadence, prepared the working day before. Where the board signa
 6. **Sort by decision urgency.** Where clean lead-time data exists, compute each dated candidate's last responsible moment (the point past which the desired date needs a tighter delivery class) and sort the shortlist by it, so "when must we decide this?" has a standing answer. Where the data does not support the computation, sort by desired date and age, and mark the sort indicative.
 7. **Attach class of service** per candidate from the written definitions, note the current class mix against any allocation, and flag where selecting a candidate would breach a class cap.
 8. **Assemble the shortlist pack** (structure under Output) and hand it to the person who asked for it. Circulating it to participants, and above all to a customer, is for that person to do after review; draft a covering note if asked, never send it.
-9. **After the meeting, record the outcomes**: each selection with its stated reason, each deferral with a revisit date that will actually fire, each discard confirmed, and any triage verdicts, as card comments and moves on the board and a short record in the team's notes.
+9. **After the meeting, record the outcomes the person gives you**, once they have confirmed the list: each selection with its stated reason, each deferral with a revisit date that will actually fire, each discard confirmed, and any triage verdicts, as card comments and moves on the board and a short record in the team's notes.
 
 ## Output
 
-The **replenishment pack**, with sections: Capacity statement; Shortlist sorted by decision urgency (each candidate with readiness verdict, class of service, dependencies, missing information, desired date and provenance); Flagged for discard; Class mix against allocation; Data quality. Afterwards, the **selection record**: selections with reasons, deferrals with revisit dates, discards confirmed. Both go wherever the team keeps its working notes, with the selection record mirrored onto the cards. Nothing goes to any external channel.
+The **replenishment pack**, with sections: Capacity statement; Shortlist sorted by decision urgency (each candidate with readiness verdict, class of service, dependencies, missing information, desired date and provenance); Flagged for discard; Class mix against allocation; Data quality; Sources read. Afterwards, the **selection record**: selections with reasons, deferrals with revisit dates, discards confirmed. Both go wherever the team keeps its working notes, with the selection record mirrored onto the cards. Nothing goes to any external channel.
 
 ## Honesty rules
 

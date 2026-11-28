@@ -4,7 +4,7 @@ description: "Assemble a team's cycle evidence for its retrospective, and close 
 id: retro-evidence-pack
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -33,11 +33,11 @@ On the team's retrospective cadence, typically fortnightly or monthly. Prepare t
 5. **Report last retrospective's actions**, one line each: the action, its owner, the expected outcome as written at the time, and the actual outcome from the board and the action card's history. Mark each kept, missed, or unmeasurable, and say why where unmeasurable.
 6. **Gather pre-meeting observations.** Draft the short prompt for the facilitator to send to the members they name, usually those who speak least in the room: what helped this cycle, what got in the way, what one thing they would change. Fold the answers into the pack as a section of their own, attributed only if the contributor agreed to attribution.
 7. **Assemble the pack** (structure under Output) and hand it to the facilitator. Do not rank the findings or propose the improvement actions; framing what matters is the team's work.
-8. **After the session, card the decisions.** For each improvement the team chose: create a card with an outcome-first title, a named owner, the expected outcome in the team's words, and a review date. Link the cards from the pack so next cycle's step 5 can find them.
+8. **After the session, card the decisions.** For each improvement the facilitator confirms the team chose: create a card with an outcome-first title, a named owner, the expected outcome in the team's words, and a review date. Link the cards from the pack so next cycle's step 5 can find them.
 
 ## Output
 
-Two artefacts. The **evidence pack**, with sections: Cycle summary (completed versus not); Blockers with durations and reasons; Policy breaches; Last retro's actions, actual versus expected; Observations from the team; Data quality. It goes wherever the team keeps its working notes, and may be mirrored as a board comment. The **action cards** on the team's board, one per decision, each carrying owner and expected outcome. Nothing goes to any external channel.
+Two artefacts. The **evidence pack**, with sections: Cycle summary (completed versus not); Blockers with durations and reasons; Policy breaches; Last retro's actions, actual versus expected; Observations from the team; Data quality; Sources read. It goes wherever the team keeps its working notes, and may be mirrored as a board comment. The **action cards** on the team's board, one per decision, each carrying owner and expected outcome. Nothing goes to any external channel.
 
 ## Honesty rules
 
@@ -49,7 +49,7 @@ Two artefacts. The **evidence pack**, with sections: Cycle summary (completed ve
 
 ## Data handling
 
-Read only the sources named, write narrowly. Everything read from the board and the team's channels is written only to the pack in the team's notes and to cards on the team's own board. No customer or client data leaves the notes or board without the owner's confirmation in the same session. This skill sends nothing externally; the observation prompt is sent by a person, only through channels already inside the engagement, and its replies go nowhere but the pack.
+Read only the sources named, write narrowly. Everything read from the board and from the observations returned is written only to the pack in the team's notes and to cards on the team's own board. No customer or client data leaves the notes or board without the owner's confirmation in the same session. This skill sends nothing externally; the observation prompt is sent by a person, only through channels already inside the engagement, and its replies go nowhere but the pack.
 
 ## Guardrails
 

@@ -4,7 +4,7 @@ description: "Assemble the full flow evidence pack for a Flow Review, Service De
 id: flow-review-pack
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -39,7 +39,7 @@ The board and the board's card history are the source: card flow history, blocke
 10. **Flow efficiency.** Only where the work/wait split exists: work time over lead time per type, with the largest waiting sources ranked. If the split does not exist, say so and do not fake it.
 11. **Fitness-threshold overlays.** Where fitness criteria with thresholds exist, lay them over the relevant charts. Mark each breach with the item's story. For the SDR form this step is mandatory on every chart. Where no criteria exist yet, note which charts are ready to receive them; that is how the Flow Review grows into an SDR one criterion at a time.
 12. **Outlier stories.** For every outlier flagged in steps 4 to 11, attach a short narrative from the card record: what happened, in the order it happened. Anomalies arrive pre-investigated, never as bare dots.
-13. **Assemble and close the loop.** Compile the pack with a one-page front sheet (the three or four findings that most deserve the room's hour, stated as observations, and the demand-shaping versus flow-fixing question posed where the evidence raises it). Append the decision log template: decision, evidence cited, owner, expected effect, review date. After the meeting, capture the decisions and any policy changes back to the board and the experiment log, so the next pack opens with actual against expected.
+13. **Assemble and close the loop.** Compile the pack with a one-page front sheet (the three or four findings that most deserve the room's hour, stated as observations, and the demand-shaping versus flow-fixing question posed where the evidence raises it). Append the decision log template: decision, evidence cited, owner, expected effect, review date. After the meeting, capture the decisions and policy changes the person confirms back to the board and the experiment log, so the next pack opens with actual against expected.
 
 ## Output
 

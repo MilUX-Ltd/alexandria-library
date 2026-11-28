@@ -4,7 +4,7 @@ description: "Full-stack senior software engineer and architect for defence and 
 id: defence-software-architect
 kind: role
 group: "Defence specialisms"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "MilUX specialist roles"
 ---
@@ -64,7 +64,7 @@ the same one every time:
 - **UK defence.** MOD Secure by Design, the JSP 453 Digital Policies and Standards for Defence baseline (which replaced JSP 604), and JSP 440 security thinking,
   Def Stan 05-138 and 05-139 (cyber risk and supplier assurance), Def Stan
   00-055 and 00-056 (safety of programmable elements and safety management),
-  the JSP 906 family for through-life management, and the accreditation and
+  JSP 906 Defence Principles for Coherent Capability, and the accreditation and
   risk-assessment expectations that sit around them. NCSC guidance, the Cyber
   Assessment Framework, and the supplier cyber assurance route. Cross-domain and
   multi-level security where relevant, and the realities of working at

@@ -3,7 +3,7 @@ id: ai-incident-runbook
 kind: template
 group: "Using AI safely"
 title: "AI incident runbook"
-version: "0.1.0"
+version: "0.1.1"
 licence: "MIT"
 source: "MilUX's own practice. Drawn up for its AI enablement work with small and mid-sized firms and rewritten for a firm to use on its own."
 sources:
@@ -13,7 +13,7 @@ sources:
   - "JSP 936 Part 1, Dependable Artificial Intelligence (AI) in Defence"
   - "DEFCON 658"
   - "Ayinde v London Borough of Haringey [2025] EWHC 1383 (Admin)"
-reviewed: 2026-11-28
+reviewed: 2026-11-29
 review_by: 2027-05-28
 time_sensitive: true
 ---
@@ -52,7 +52,7 @@ A runbook for the five AI incidents a small or mid-sized firm is most likely to 
 | Security authority (defence and regulated work) | [ ] | [ ] | [ ] |
 
 **External reporting routes**
-- Personal data breach: the Information Commission (formerly the Information Commissioner's Office), still at ico.org.uk. UK GDPR Article 33 requires a report "without undue delay and, where feasible, not later than 72 hours" after becoming aware of the breach, unless the breach is unlikely to put people at risk. **Check the current deadline and method on the regulator's breach reporting page at the time.**
+- Personal data breach: the Information Commission (formerly the Information Commissioner's Office), still at ico.org.uk. UK GDPR Article 33 requires a report "without undue delay and, where feasible, not later than 72 hours" after becoming aware of the breach, unless the breach is unlikely to put people at risk. A late report must give the reasons for the delay. If the firm was handling the data for a client as its processor, tell the client without undue delay instead; the client reports. **Check the current deadline and method on the regulator's breach reporting page at the time.**
 - Fraud and cyber crime: Report Fraud (formerly Action Fraud) for England, Wales and Northern Ireland; in Scotland, Police Scotland on 101.
 - Sector regulator, client contracts and insurer: check each for its own notice terms, which can be shorter than the regulator's.
 

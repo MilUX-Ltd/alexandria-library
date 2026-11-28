@@ -4,7 +4,7 @@ description: "Turn a decided set of sub-processors and data flows into the compl
 id: draft-compliance-artefacts
 kind: skill
 group: "Agentic Engineering"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "MilUX's agentic engineering practice"
 ---
@@ -44,7 +44,7 @@ The output of the architecture step and, where it has run, of `plan-technical-se
 4. **Derive the artefacts** from the list, one processor at a time:
    - **Privacy policy and cookie notice:** a line per processor saying what it is, the data, the lawful basis, and the consent gate where relevant. Remove anything the new architecture drops.
    - **DPIA processor table:** a row per processor with its role, the personal data, the transfer position and the recorded mechanism.
-   - **Consent position:** say which scripts wait for consent, and that nothing non-essential runs before it.
+   - **Consent position:** say which scripts wait for consent and which, if any, run without it under a PECR exception (strictly necessary; first-party analytics solely to improve the service; adapting appearance or functionality to the user's choice). For the last two, the notice must explain them and give a simple, free way to object. Advertising and tracking scripts always wait for consent.
 5. **Reconcile, do not duplicate.** Update existing rows in place. Add only what is new. Flag a conflict with what is already published; do not overwrite it silently.
 6. **Note what stays open:** anything needing a real agreement to be linked, a residency decision, or a legal review the owner must sign off.
 
