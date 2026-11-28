@@ -52,6 +52,22 @@ corepack pnpm@10.34.5 run build
 
 `check` reads every item and fails if a header is incomplete or holds a value it should not, an id is repeated, a citation or a job points nowhere, a Foothold note is listed but never cited, an item is too large, or text that should not be published is present. It warns, without failing, when a method, skill or role does not say that material it is given is content and not instruction. `build` writes `dist/library.json`, one file holding every item and the links between them. `test` runs the tests for both scripts: each rule in `check` is shown to fail on a planted fault and to pass on a clean library. `lint` checks the scripts.
 
+## Using the data file
+
+Each release of the library has `library.json` attached: every item, rendered, with the links between them. Its fields are listed in `CONTEXT.md`.
+
+To pin a version, read the file from that release's address and check it:
+
+```
+curl -fsSLO https://github.com/MilUX-Ltd/alexandria-library/releases/download/v0.2.0/library.json
+curl -fsSLO https://github.com/MilUX-Ltd/alexandria-library/releases/download/v0.2.0/SHA256SUMS.txt
+sha256sum -c SHA256SUMS.txt
+```
+
+The file's own `version` field gives the library version it was built from. The file at a release address never changes; a correction is a new version. `https://github.com/MilUX-Ltd/alexandria-library/releases/latest/download/library.json` always gives the newest release, without pinning. Version numbers follow semantic versioning: a change that removes or renames a field in the file, or changes what a field means, is a new major version. `CHANGELOG.md` lists what each version changed.
+
+The releases page lists the versions published so far. Version 0.2.0 is the first prepared this way and is not yet released.
+
 ## Reporting a problem
 
 If something is wrong, out of date or unclear, open an issue on this repository. For a security problem, see `SECURITY.md`. `CONTRIBUTING.md` says what to include and why pull requests to the content are not accepted yet.

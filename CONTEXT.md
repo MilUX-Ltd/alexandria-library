@@ -24,7 +24,7 @@
 | `notes/`, `methods/`, `skills/`, `roles/`, `templates/` | The items, as Markdown with a header. The header schema is in `CLAUDE.md`. |
 | `routes.json` | `routes` (each `{ id, name, steps }`, steps being item ids), `skillOrder` (skill ids in the order they are used), and `does` (a one-sentence description per item id, used in place of the summary). |
 | `foothold.json` | An object from Foothold note id to that note's title. |
-| `dist/library.json` | The built data file. Not committed. |
+| `dist/library.json` | The built data file. Not committed. Each release has a copy attached, with `SHA256SUMS.txt` (see `docs/adr/0004-publishing-the-data-file.md`). |
 
 ## The data file
 
@@ -35,7 +35,7 @@ Top level:
 | Field | Meaning |
 |---|---|
 | `version` | The library's version, from `package.json` |
-| `built` | When the file was built, as an ISO 8601 time |
+| `built` | When the file was built, as an ISO 8601 time. In a release it is the tagged commit's time, so the file can be rebuilt byte for byte. |
 | `counts` | Number of items of each kind |
 | `items` | Every item, sorted by kind, then group, then id |
 | `edges` | Every link between items, as `[from, to]` pairs of ids |

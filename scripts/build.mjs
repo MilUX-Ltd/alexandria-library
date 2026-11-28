@@ -137,8 +137,17 @@ export function buildLibrary(root = ROOT, { now } = {}) {
 }
 
 // Run as a script (not when a test imports it).
+// SOURCE_DATE_EPOCH (seconds), when set, fixes the build time so a release can be built twice
+// and compared byte for byte.
+export function buildTime(env = process.env) {
+  const s = env.SOURCE_DATE_EPOCH;
+  if (s === undefined || s === '') return new Date();
+  if (!/^\d+$/.test(s)) throw new Error(`SOURCE_DATE_EPOCH "${s}" is not a whole number of seconds`);
+  return new Date(Number(s) * 1000);
+}
+
 if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpathSync(process.argv[1])) {
-  const out = buildLibrary();
+  const out = buildLibrary(ROOT, { now: buildTime() });
   mkdirSync(join(ROOT, 'dist'), { recursive: true });
   writeFileSync(join(ROOT, 'dist/library.json'), JSON.stringify(out));
   console.log(`dist/library.json: ${out.items.length} items, ${out.edges.length} links`);
