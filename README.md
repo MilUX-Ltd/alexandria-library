@@ -2,7 +2,7 @@
 
 Alexandria is MilUX's library for working in the defence sector with AI agents. It holds what we have learned doing that work, and the methods, skills, roles and templates we use.
 
-Site: <!-- SITE-ADDRESS: to be filled in -->
+Site: https://alexandria-site.milux.workers.dev (a temporary address). To use the library from an AI tool, add `/mcp` to that address as a custom connector.
 
 ## What is in it
 
