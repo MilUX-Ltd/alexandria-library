@@ -1,10 +1,10 @@
 ---
 name: daily-board-brief
-description: "Prepare the overnight exceptions pack for a daily kanban meeting or a workflow kanban meeting: what changed on the board, what blocked (detected from inactivity as well as declared), what aged past the ageing policy's thresholds with the five oldest items' stories, which handoff queues grew, and ageing alarms escalated per policy. Use when someone says 'prep the stand-up', 'run the daily brief', 'what changed overnight?', 'anything blocked or ageing?', or on a daily cadence for any team or workflow board. Not for retrospectives (retro-evidence-pack), not for replenishment (replenishment-prep), and not a status recital: it reports exceptions so the meeting spends its minutes deciding."
+description: "Prepare the overnight exceptions pack for a daily kanban meeting or a workflow kanban meeting: what changed on the board, what blocked (detected from inactivity as well as declared), what aged past the ageing policy's thresholds with the five oldest items' stories, which handoff queues grew, and ageing alarms drafted for escalation per policy. Use when someone says 'prep the stand-up', 'run the daily brief', 'what changed overnight?', 'anything blocked or ageing?', or on a daily cadence for any team or workflow board. Not for retrospectives (retro-evidence-pack), not for replenishment (replenishment-prep), and not a status recital: it reports exceptions so the meeting spends its minutes deciding."
 id: daily-board-brief
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -26,7 +26,7 @@ Daily, before the team's meeting, covering everything since the previous brief. 
 ## Procedure
 
 1. **Diff the board** against the last brief: cards created, moved, finished, discarded. Summarise in a handful of lines; movement that matches expectation is background, not exception.
-2. **Detect blockage.** Two passes. First the declared blocks: flagged cards with reason and blocked-time running. Second the undeclared: in-progress cards with no activity (no move, comment or edit) beyond the inactivity threshold, four working days by default or the team's chosen figure. For each undeclared candidate, draft the question for the meeting ("nothing has touched X since Tuesday; blocked, or just quiet?") rather than asserting the block. When a block is confirmed, timestamp it and capture the reason on the card while it is fresh; that record is what later blocker analysis consumes.
+2. **Detect blockage.** Two passes. First the declared blocks: flagged cards with reason and blocked-time running. Second the undeclared: in-progress cards with no activity (no move, comment or edit) beyond the inactivity threshold, four working days by default or the team's chosen figure. For each undeclared candidate, draft the question for the meeting ("nothing has touched X since Tuesday; blocked, or just quiet?") rather than asserting the block. When the team confirms a block, propose the timestamp and reason for the card, and add them when the person running the brief agrees; that record is what later blocker analysis consumes.
 3. **Compute ageing.** Rank open items by age against expectation. List everything past an alarm threshold, and always the five oldest items with their stories: what the item is, when it arrived, where it has sat, what it waits on, who touched it last. The stories are what make the age decidable.
 4. **Fire the alarms per policy.** For each threshold breach, draft the escalation the ageing policy names (the comment, and the owner it would tag), with the item's story attached, and list it under Needs a decision today. Add the tag or comment only when the person running the brief confirms it. Record each alarm fired and each prior alarm still awaiting a decision; an old item without a recorded decision is itself an exception.
 5. **Watch the queues.** On a workflow board, measure each handoff buffer and between-stage queue against yesterday: which grew, which starved the stage after it. Name the seam, not just the number.
@@ -35,7 +35,7 @@ Daily, before the team's meeting, covering everything since the previous brief. 
 
 ## Output
 
-The **daily brief**, one page, with sections: Needs a decision today; What changed; Blocked (declared and suspected); Ageing (alarms fired, five oldest with stories); Queues and handoffs; External waits; Data quality. It goes wherever the team keeps its working notes, optionally mirrored as a board comment. Escalations go to the board per the ageing policy. Nothing goes to any external channel.
+The **daily brief**, one page, with sections: Needs a decision today; What changed; Blocked (declared and suspected); Ageing (alarms fired, five oldest with stories); Queues and handoffs; External waits; Data quality; Sources read. It goes wherever the team keeps its working notes, optionally mirrored as a board comment. Drafted escalations go to the board only when the person running the brief confirms them. Nothing goes to any external channel.
 
 ## Honesty rules
 

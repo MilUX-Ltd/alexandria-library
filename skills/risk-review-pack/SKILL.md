@@ -1,10 +1,10 @@
 ---
 name: risk-review-pack
-description: "Assemble the risk picture for a Service Risk Review (service scope) or Organisational Risk Review (portfolio scope) from the system's own records: blocker clusters with magnitudes, dependency exposures and provider breach ledgers, lead-time tail risks by cause, abort patterns against commitment criteria, and conformance and safety risks with evidence trails on defence engagements. Use when someone says 'prepare the risk review', 'assemble the risk pack', 'what does the board say our risks are', 'aggregate the portfolio risks', or ahead of any monthly risk review on a delivery engagement. Candidate risks arrive ranked with frequencies attached; mitigation actions are carded and tracked to closure. Not a risk register audit for its own sake, not an ops or strategy review pack (those have their own skills), and it does not set risk appetite or choose hedges; humans do that in the review."
+description: "Assemble the risk picture for a Service Risk Review (service scope) or Organisational Risk Review (portfolio scope) from the system's own records: blocker clusters with magnitudes, dependency exposures and provider breach ledgers, lead-time tail risks by cause, abort patterns against commitment criteria, and conformance and safety risks with evidence trails on defence engagements. Use when someone says 'prepare the risk review', 'assemble the risk pack', 'what does the board say our risks are', 'aggregate the portfolio risks', or ahead of any monthly risk review on a delivery engagement. Candidate risks arrive ranked with frequencies attached; mitigation actions are carded and tracked to closure. Not a risk register audit for its own sake, not an ops review pack (ops-review-pack) or a strategy review pack, and it does not set risk appetite or choose hedges; humans do that in the review."
 id: risk-review-pack
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -37,11 +37,11 @@ You assemble the evidence pack for a risk review, at service scope (the Service 
 7. **Rank the candidate risks.** One list, frequencies and magnitudes attached, categorised, with likelihood and impact analysed against customer expectations including non-functional and safety characteristics.
 8. **At organisational scope, add the analysis dimensions.** Class each risk by market role, lifecycle stage, urgency, delay impact and technical risk, and name exposure concentrations across services. For upstream options, attach the option-pricing posture: cycle times and discard rates per uncertainty band, so paying more for options under high uncertainty is a costed decision, and option triage (invest, shelve, discard) has numbers in front of it.
 9. **Track the previous review's outputs.** Every mitigation from the last review shown with its card and status; every policy update shown as deployed in configuration or flagged as minuted and not done, which is a finding.
-10. **After the review, card the actions.** Each mitigation becomes a card with an owner, linked from the pack; each policy change is carded for its owner to deploy, and the next pack checks that it was, never just minuted.
+10. **After the review, card the actions the person confirms.** Each confirmed mitigation becomes a card with an owner, linked from the pack; each policy change is carded for its owner to deploy, and the next pack checks that it was, never just minuted.
 
 ## Output
 
-A risk pack per review, filed with the engagement's working records (marked as a draft while in iteration), with mitigation actions as cards on the board and a summary comment on the review's own card. The pack is for the review room; it goes to no external channel.
+A risk pack per review, filed with the engagement's working records (marked as a draft while in iteration), with mitigation actions as cards on the board and a summary comment on the review's own card when the person asks. The pack is for the review room; it goes to no external channel.
 
 ## Honesty rules
 

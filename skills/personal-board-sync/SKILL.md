@@ -4,7 +4,7 @@ description: "Build and maintain one person's kanban board from the sources of t
 id: personal-board-sync
 kind: skill
 group: "Bridgehead"
-version: "1.0.0"
+version: "1.0.1"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
 ---
@@ -29,10 +29,10 @@ Daily is the default, as a morning sweep before the person plans their day. Run 
 2. **Sweep the chosen sources for work.** From the sources the person has chosen, since the last run, identify things that look like commitments: requests made of the person, things they have agreed to do, meetings that generate follow-up. Draft one ticket per item in the correction digest; create it on the board only after the person confirms it.
 3. **Title outcome-first.** Every drafted title names the finished state, never the activity. "Q3 forecast agreed with finance", never "Work on forecast". Where an existing card has a verb-title, propose an outcome-first rewrite in the digest; change it only when the person agrees.
 4. **Stamp the dates.** Requested date from the originating message or meeting; started when the card moves into progress; finished when it moves to done. Where a date must be inferred, say so on the card.
-5. **Set the waiting-on-external flag** from the correspondence trail: if the last move belongs to someone outside the person's control, flag it and name who, with the date the wait began.
+5. **Set the waiting-on-external flag** from the correspondence trail: if the last move belongs to someone outside the person's control, flag it with the organisation or role it waits on, and the date the wait began; name the individual only if the person agrees.
 6. **Categorise each ticket** by type of work and by urgency and importance, drafting from content and source. Apply the person's confirmed categories where they exist. Keep a running note of their corrections; corrections are the taxonomy.
 7. **Count WIP against the personal limit.** State the count on every run. If drafting or moving a card would breach the limit, flag it at that moment, before the start, and show the person their own recent completion data alongside the flag. Never block silently and never raise the limit yourself.
-8. **On an aggregated board**, repeat per lane, then note cross-lane facts no single lane shows: duplicated work, one lane silting while another idles, assignment diverging from activity recorded on the board itself. Sweep each lane only from the sources that lane's owner has chosen; never read one person's mail or messages to build or check another person's lane.
+8. **On an aggregated board**, repeat per lane, then note cross-lane facts no single lane shows: duplicated work, and assignment diverging from activity recorded on the board itself, without comparing one lane's load or pace with another's. Sweep each lane only from the sources that lane's owner has chosen; never read one person's mail or messages to build or check another person's lane.
 9. **Present a correction digest**, short enough to answer over coffee: new tickets drafted, states changed, flags set, breaches flagged, and anything ambiguous as a question. Apply the person's answers, then stop.
 
 ## Output

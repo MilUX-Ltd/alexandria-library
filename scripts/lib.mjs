@@ -23,7 +23,7 @@ export function parse(file) {
   for (let i = 0; i < lines.length; i++) {
     const kv = lines[i].match(/^([A-Za-z_]+):\s*(.*)$/);
     if (!kv) { if (lines[i].trim()) odd.push(lines[i]); continue; }
-    let v = kv[2].trim();
+    const v = kv[2].trim();
     if (v === '' && lines[i + 1] && /^\s+-\s/.test(lines[i + 1])) {
       const list = [];
       while (lines[i + 1] && /^\s+-\s/.test(lines[i + 1])) { list.push(unquote(lines[++i].replace(/^\s+-\s/, '').trim())); }
@@ -40,7 +40,7 @@ function unquote(v) {
   return v;
 }
 
-function walk(dir, out = []) {
+export function walk(dir, out = []) {
   if (!existsSync(dir)) return out;
   for (const f of readdirSync(dir)) {
     const p = join(dir, f);
@@ -50,17 +50,18 @@ function walk(dir, out = []) {
 }
 
 // Every item file, with the kind its folder says it is and the id its path says it has.
-export function itemFiles() {
+// Pass a root to read another folder; tests do this.
+export function itemFiles(root = ROOT) {
   const list = [];
-  for (const p of walk(join(ROOT, 'notes'))) list.push({ file: p, kind: 'note', id: p.split('/').pop().replace('.md', ''), domain: p.split('/').slice(-2)[0] });
-  for (const p of walk(join(ROOT, 'methods'))) list.push({ file: p, kind: 'method', id: p.split('/').pop().replace('.md', '') });
-  for (const p of walk(join(ROOT, 'skills'))) if (p.endsWith('/SKILL.md')) list.push({ file: p, kind: 'skill', id: p.split('/').slice(-2)[0] });
-  for (const p of walk(join(ROOT, 'roles'))) list.push({ file: p, kind: 'role', id: p.split('/').pop().replace('.md', '') });
-  for (const p of walk(join(ROOT, 'templates'))) list.push({ file: p, kind: 'template', id: p.split('/').pop().replace('.md', '') });
-  return list.map((x) => ({ ...x, rel: relative(ROOT, x.file) }));
+  for (const p of walk(join(root, 'notes'))) list.push({ file: p, kind: 'note', id: p.split('/').pop().replace('.md', ''), domain: p.split('/').slice(-2)[0] });
+  for (const p of walk(join(root, 'methods'))) list.push({ file: p, kind: 'method', id: p.split('/').pop().replace('.md', '') });
+  for (const p of walk(join(root, 'skills'))) if (p.endsWith('/SKILL.md')) list.push({ file: p, kind: 'skill', id: p.split('/').slice(-2)[0] });
+  for (const p of walk(join(root, 'roles'))) list.push({ file: p, kind: 'role', id: p.split('/').pop().replace('.md', '') });
+  for (const p of walk(join(root, 'templates'))) list.push({ file: p, kind: 'template', id: p.split('/').pop().replace('.md', '') });
+  return list.map((x) => ({ ...x, rel: relative(root, x.file) }));
 }
 
-export function readJson(name, fallback) {
-  const p = join(ROOT, name);
+export function readJson(name, fallback, root = ROOT) {
+  const p = join(root, name);
   return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fallback;
 }
