@@ -1,0 +1,11 @@
+# Every change is reviewed by the maintainer. The lines below name the paths that
+# matter most: the instructions other people's AI tools follow, the checks that
+# guard what is published, the pipeline, the agent guard and the build context.
+*                  @matt-milux
+/methods/          @matt-milux
+/skills/           @matt-milux
+/roles/            @matt-milux
+/scripts/          @matt-milux
+/.github/          @matt-milux
+/.claude/          @matt-milux
+/CLAUDE.md         @matt-milux

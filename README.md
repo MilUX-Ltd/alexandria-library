@@ -52,4 +52,4 @@ corepack pnpm@10.34.5 run build
 
 ## Reporting a problem
 
-If something is wrong, out of date or unclear, open an issue on this repository. For a security problem, see `SECURITY.md`.
+If something is wrong, out of date or unclear, open an issue on this repository. For a security problem, see `SECURITY.md`. `CONTRIBUTING.md` says what to include and why pull requests to the content are not accepted yet.
