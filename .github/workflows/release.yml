@@ -1,0 +1,108 @@
+# Publishes a versioned data file when the maintainer pushes a tag vX.Y.Z (docs/adr/0004).
+# The verify job is read-only. The release job is the only job in the repository that may write,
+# and it writes only the release. No secret is used beyond the workflow's own token. Actions are
+# pinned by commit SHA, the same pins as checks.yml; the release is made with the gh command that
+# GitHub's runners already carry.
+name: release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions: {}
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      sha256: ${{ steps.build.outputs.sha256 }}
+      epoch: ${{ steps.build.outputs.epoch }}
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+        with:
+          node-version: 24
+      - name: The tagged commit is on main
+        run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+      - name: Install
+        run: corepack pnpm@10.34.5 install --frozen-lockfile
+      - name: The tag matches package.json and CHANGELOG.md
+        env:
+          TAG: ${{ github.ref_name }}
+        run: node scripts/release-check.mjs "$TAG"
+      - name: Lint, test and check
+        run: |
+          corepack pnpm@10.34.5 run lint
+          corepack pnpm@10.34.5 test
+          corepack pnpm@10.34.5 run check
+      - name: Build twice; the bytes must match
+        id: build
+        run: |
+          epoch="$(git log -1 --format=%ct "$GITHUB_SHA")"
+          SOURCE_DATE_EPOCH="$epoch" corepack pnpm@10.34.5 run build
+          cp dist/library.json "$RUNNER_TEMP/first.json"
+          SOURCE_DATE_EPOCH="$epoch" corepack pnpm@10.34.5 run build
+          cmp "$RUNNER_TEMP/first.json" dist/library.json
+          echo "epoch=$epoch" >> "$GITHUB_OUTPUT"
+          echo "sha256=$(sha256sum dist/library.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+
+  release:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+        with:
+          node-version: 24
+      - name: Install
+        run: corepack pnpm@10.34.5 install --frozen-lockfile
+      - name: Build, and check it is the file the verify job built
+        env:
+          SOURCE_DATE_EPOCH: ${{ needs.verify.outputs.epoch }}
+          WANT: ${{ needs.verify.outputs.sha256 }}
+        run: |
+          corepack pnpm@10.34.5 run build
+          (cd dist && sha256sum library.json > SHA256SUMS.txt)
+          have="$(cut -d' ' -f1 dist/SHA256SUMS.txt)"
+          if [ "$have" != "$WANT" ]; then
+            echo "The file built here ($have) is not the one the verify job built ($WANT)."
+            exit 1
+          fi
+      - name: Release notes from CHANGELOG.md
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          version="${TAG#v}"
+          awk -v v="$version" '
+            $0 ~ "^## " v "([ (]|$)" { on = 1; next }
+            on && /^## / { exit }
+            on { print }
+          ' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          printf '\nSHA-256 of library.json: %s\n' "$(cut -d' ' -f1 dist/SHA256SUMS.txt)" >> "$RUNNER_TEMP/notes.md"
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" \
+            dist/library.json \
+            dist/SHA256SUMS.txt \
+            --verify-tag \
+            --title "Alexandria library ${TAG#v}" \
+            --notes-file "$RUNNER_TEMP/notes.md"

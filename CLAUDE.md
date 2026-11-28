@@ -8,6 +8,8 @@ Alexandria is MilUX's library for working in the defence sector with AI agents, 
 
 The library's version is the `version` field in `package.json`; the build stamps it into the data file. Each item also carries its own `version`. State the current library version and the intended bump before changing anything, and record the change in `CHANGELOG.md`. Tags are annotated `vX.Y.Z` and are made by the releaser, never by an agent.
 
+A release is a small pull request that sets the version in `package.json` and changes its `CHANGELOG.md` heading from "(unreleased)" to the date, then a tag on the merged commit. The tag starts `.github/workflows/release.yml`, which refuses to publish unless the tag, `package.json` and `CHANGELOG.md` agree, and attaches `library.json` to the release (`docs/adr/0004-publishing-the-data-file.md`).
+
 ## The five kinds
 
 | Kind | Folder | File | Id |

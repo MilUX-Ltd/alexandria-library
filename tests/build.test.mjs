@@ -5,7 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildLibrary } from '../scripts/build.mjs';
+import { buildLibrary, buildTime } from '../scripts/build.mjs';
 import { makeLibrary, put, cleanUp } from './fixture.mjs';
 
 after(cleanUp);
@@ -95,4 +95,22 @@ test('the script writes dist/library.json under the root it is given', () => {
   const file = join(root, 'dist/library.json');
   assert.ok(existsSync(file));
   assert.equal(JSON.parse(readFileSync(file, 'utf8')).version, '9.9.9');
+});
+
+test('SOURCE_DATE_EPOCH fixes the build time, and a bad value is refused', () => {
+  assert.equal(buildTime({ SOURCE_DATE_EPOCH: '1764374400' }).toISOString(), '2025-11-29T00:00:00.000Z');
+  assert.throws(() => buildTime({ SOURCE_DATE_EPOCH: 'yesterday' }), /not a whole number/);
+  assert.ok(buildTime({}) instanceof Date);
+});
+
+test('two runs of the script with SOURCE_DATE_EPOCH set write the same bytes', () => {
+  const root = makeLibrary();
+  const script = fileURLToPath(new URL('../scripts/build.mjs', import.meta.url));
+  const env = { ...process.env, SOURCE_DATE_EPOCH: '1764374400' };
+  const file = join(root, 'dist/library.json');
+  spawnSync(process.execPath, [script, '--root', root], { env });
+  const first = readFileSync(file);
+  spawnSync(process.execPath, [script, '--root', root], { env });
+  assert.ok(first.equals(readFileSync(file)));
+  assert.equal(JSON.parse(first).built, '2025-11-29T00:00:00.000Z');
 });

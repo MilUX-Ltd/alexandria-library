@@ -10,3 +10,4 @@ Read at the start of every session. Add a dated entry when something surprised y
 - Plain `pnpm` and `npm` may not be on the path on the maintainers' computers. Use `corepack pnpm@10.34.5`, which matches `packageManager` in `package.json`.
 - `scripts/check.mjs` and `scripts/build.mjs` export their work as functions so tests can call them, and run as scripts only when Node is pointed at the file. If that test ever stops matching, the script would print nothing and exit 0, so a test runs each script as a separate process and checks its output and exit code.
 - The `node --test` runner on Node 22 does not take a folder name; the `test` script passes `tests/*.test.mjs`.
+- The data file carries a build time, so two builds differ unless `SOURCE_DATE_EPOCH` is set. The release workflow sets it to the tagged commit's time so it can build twice and compare bytes.
