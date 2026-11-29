@@ -66,7 +66,7 @@ sha256sum -c SHA256SUMS.txt
 
 The file's own `version` field gives the library version it was built from. The file at a release address never changes; a correction is a new version. `https://github.com/MilUX-Ltd/alexandria-library/releases/latest/download/library.json` always gives the newest release, without pinning. Version numbers follow semantic versioning: a change that removes or renames a field in the file, or changes what a field means, is a new major version. `CHANGELOG.md` lists what each version changed.
 
-The releases page lists the versions published so far. Version 0.2.0 is the first prepared this way and is not yet released.
+The releases page lists the versions published so far. Version 0.2.0 is the first published this way.
 
 ## Reporting a problem
 

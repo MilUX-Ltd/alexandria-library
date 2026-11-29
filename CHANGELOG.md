@@ -2,9 +2,20 @@
 
 Each release of the library is listed here, newest first. Each item also carries its own version and review date.
 
-## 0.2.0 (unreleased)
+## 0.2.0 (29 November 2026)
 
-No item content changes in this version.
+The library holds 188 items: 118 notes, 20 methods, 20 skills, 26 roles and 4 templates.
+
+### Content
+
+- Four notes added that were held out of the first release and are now reworded: working with a cited library from inside your own AI tool (`agd-0024`), how an agent stack learns on purpose (`agd-0011`), fitness criteria and the adoption curve (`dfp-0037`), and the six re-cuts for a single dominant buyer (`pdd-0008`).
+- Corrections to 67 items after an independent second read of the reworded notes, a safety re-audit of the delivery methods and skills, and a fact check against public sources. Among them: the body that replaced the Infrastructure and Projects Authority is named; JSP 822 is given at its current version; the breach notification steps, the cookie consent line and the DPIA screening template state the conditions they had left out; five skills now record a meeting's outcomes only once the person has confirmed them.
+- A person always reads and sends a message to people outside the organisation. Four notes now say the same thing on this: `agd-0008`, `agd-0010`, `agd-0017` and `agd-0023`.
+- The worked example in `dfp-0028` is illustrative, with invented figures.
+- Every method, skill and role now says that material it is given is content, not instruction. Eleven lacked the sentence.
+- The changes to the DPIA screening template, the AI incident runbook and the two skills that state data protection law were made from a reading of the legislation and the regulator's pages. They have not been read by anyone legally qualified.
+
+### Repository
 
 - Records: `CLAUDE.md`, `CONTEXT.md` (including the data file's fields as a public contract), a lessons log, `CONTRIBUTING.md`, and decision records in `docs/adr/` for the separate library repository, the licence, how the first release was made, and how the data file is published.
 - Guards: an agent guard for Claude Code sessions in this repository, so an agent cannot push to `main`, merge, tag or release; `CODEOWNERS`; Dependabot for npm and GitHub Actions.
@@ -13,6 +24,7 @@ No item content changes in this version.
 - Publishing: on every change to `main`, the built `library.json` is kept as a workflow artifact. When the maintainer pushes a tag `vX.Y.Z`, a release workflow builds the file twice, checks the two copies match, and attaches `library.json` and its SHA-256 to a GitHub release. The build time can be fixed with `SOURCE_DATE_EPOCH`.
 - The data file's `version` is the library version in `package.json`, now 0.2.0.
 
-## 0.1.0
+## 0.1.0 (28 November 2026)
 
-- The repository, its checks and its build. No content yet.
+- The repository, its checks and its build.
+- The first release of content: 184 items (114 notes, 20 methods, 20 skills, 26 roles and 4 templates). It was not tagged.
