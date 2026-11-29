@@ -2,6 +2,10 @@
 
 Each release of the library is listed here, newest first. Each item also carries its own version and review date.
 
+## Unreleased
+
+- One job in `routes.json` is renamed: "Work has been built and needs accepting".
+
 ## 0.2.0 (29 November 2026)
 
 The library holds 188 items: 118 notes, 20 methods, 20 skills, 26 roles and 4 templates.
