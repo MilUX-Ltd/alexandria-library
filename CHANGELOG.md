@@ -4,6 +4,7 @@ Each release of the library is listed here, newest first. Each item also carries
 
 ## Unreleased
 
+- The README gives the site's own address, https://alexandria.milux.co.uk.
 - One job in `routes.json` is renamed: "Work has been built and needs accepting".
 
 ## 0.2.0 (29 November 2026)
