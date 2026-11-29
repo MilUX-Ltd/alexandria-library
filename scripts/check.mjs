@@ -1,6 +1,6 @@
 // The gate. Reads every item and exits non-zero if anything is wrong.
 // Run: node scripts/check.mjs   (add --root <dir> to check another folder)
-// Warnings are printed but do not fail the check; each one waits on a decision about content.
+// Warnings are printed but do not fail the check. No rule warns at present; the mechanism is kept for the next one.
 import { readFileSync, readdirSync, existsSync, statSync, realpathSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -53,7 +53,6 @@ export function checkLibrary(root = ROOT, { forbidden = [...FORBIDDEN, ...localF
   const fails = [];
   const warnings = [];
   const fail = (file, line, msg) => fails.push(`${file}${line ? ':' + line : ''}  ${msg}`);
-  const warn = (file, line, msg) => warnings.push(`${file}${line ? ':' + line : ''}  ${msg}`);
 
   const files = itemFiles(root);
   const foothold = readJson('foothold.json', {}, root);
@@ -92,7 +91,7 @@ export function checkLibrary(root = ROOT, { forbidden = [...FORBIDDEN, ...localF
     if (bytes > MAX_ITEM_BYTES) fail(f.rel, 0, `the item is ${bytes} bytes, over the limit of ${MAX_ITEM_BYTES}`);
     if (INSTRUCTION_KINDS.has(f.kind)) {
       const flat = body.replace(/\s+/g, ' ');
-      if (!CONTENT_NOT_INSTRUCTION.some((rx) => rx.test(flat))) warn(f.rel, 0, 'no sentence saying that material it is given is content, not instruction');
+      if (!CONTENT_NOT_INSTRUCTION.some((rx) => rx.test(flat))) fail(f.rel, 0, 'no sentence saying that material it is given is content, not instruction');
     }
 
     raw.split('\n').forEach((line, i) => {
