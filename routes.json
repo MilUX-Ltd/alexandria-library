@@ -26,7 +26,7 @@
     },
     {
       "id": "accept",
-      "name": "Built work needs accepting",
+      "name": "Work has been built and needs accepting",
       "steps": [
         "author-spec",
         "agd-0028",
