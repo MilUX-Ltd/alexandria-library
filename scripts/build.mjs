@@ -48,10 +48,7 @@ export function buildLibrary(root = ROOT, { now } = {}) {
   const skillRx = skillIds.length ? new RegExp('`(' + alt(skillIds) + ')`', 'g') : never;
   // The names people use in running text for a skill or a method.
   const ALIASES = {
-    'architecture discovery': 'architecture-discovery', 'intake gate': 'intake-classification', 'intake classification': 'intake-classification',
-    'pre-uat review': 'pre-uat-review', 'pre-uat diff review': 'pre-uat-review', 'flow review': 'flow-review', 'incident response': 'incident-response',
-    'technical setup': 'plan-technical-setup', 'compliance artefacts': 'draft-compliance-artefacts', 'user acceptance testing': 'run-uat', 'user acceptance test': 'run-uat',
-    'definition of ready': 'author-spec', 'failing acceptance tests': 'author-spec', 'build preflight': 'new-software-build', 'preflight gate': 'new-software-build',
+    'incident response': 'incident-response', 'compliance artefacts': 'draft-compliance-artefacts',
     'human factors integration plan': 'ins-0002', 'hfip': 'ins-0002', 'value proposition canvas': 'ins-0003', 'value proposition test': 'ins-0003',
     'red-team': 'ins-0004', 'red team': 'ins-0004', 'evidence weight': 'ins-0074', 'continuous research': 'ins-0075', 'commissioned research': 'ins-0076', 'contract review': 'ins-0078', 'ir35': 'ins-0078',
     'dpia screening': 'dpia-screening', 'ethics check': 'ethics-check', 'supplier due diligence questions': 'supplier-due-diligence-questions', 'ai incident runbook': 'ai-incident-runbook',
