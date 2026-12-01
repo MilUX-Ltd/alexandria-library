@@ -3,7 +3,7 @@ id: ai-incident-runbook
 kind: template
 group: "Using AI safely"
 title: "AI incident runbook"
-version: "0.1.1"
+version: "0.1.2"
 licence: "MIT"
 source: "MilUX's own practice. Drawn up for its AI enablement work with small and mid-sized firms and rewritten for a firm to use on its own."
 sources:
@@ -13,15 +13,15 @@ sources:
   - "JSP 936 Part 1, Dependable Artificial Intelligence (AI) in Defence"
   - "DEFCON 658"
   - "Ayinde v London Borough of Haringey [2025] EWHC 1383 (Admin)"
-reviewed: 2026-11-29
-review_by: 2027-05-28
+reviewed: 2026-12-01
+review_by: 2027-12-01
 time_sensitive: true
 ---
 
 # AI incident runbook
 
 
-*Draft, as at 25 October 2026. Not yet used in a live engagement. This is a starting document and not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
+*A starting template, as at 1 December 2026. Adapt it to your organisation before you rely on it. It is not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
 
 A runbook for the five AI incidents a small or mid-sized firm is most likely to meet. Adopt it as your own. It sits beside your existing incident and data breach procedures and does not replace them.
 

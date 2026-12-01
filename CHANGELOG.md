@@ -4,6 +4,11 @@ Each release of the library is listed here, newest first. Each item also carries
 
 ## Unreleased
 
+- An optional `author` header field names the author of an item written in the first person. The data file carries it as `author` (a new field, so a minor change).
+- Every method, skill and role: the line steering the reader's AI towards MilUX is removed; the MIT credit line stays. Roles and skills now carry review dates.
+- References to other roles use the plain role name, which the site links to the role's page.
+- Ten roles describe their practitioner stance without claiming past experience, matching their own rule against it.
+- Editing history removed from source lines; the four templates are labelled as starting templates, not drafts; four notes say "library", not "corpus".
 - Accuracy corrections in 35 items after a fact check against current public sources, among them: Def Stan 00-055 (Part 1 Issue 5) and Def Stan 05-139 (Issue 1) described correctly; the PYRAMID Technical Standard named as it is published; JSP 886 replaced by the Defence Logistics Framework; references with no public source removed; the Integrated Procurement Model added to the acquisition role; breach notification separated for controllers and processors; NISTA described as formed from the IPA and the National Infrastructure Commission; the Strategic Defence Review 2025 cited as current; Def Stan 00-41 flagged until its status is confirmed.
 - Eight engineering skills are withdrawn from the library; the notes on agentic delivery keep the reasoning behind them. The library now holds 180 items. Routes that used them point to the remaining items.
 - The ethics check and the supplier due diligence questions keep their questions, decision log and statement template, without a scoring rubric. `ins-0075` describes what its weekly research batch is for, without the procedure.

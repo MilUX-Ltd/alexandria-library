@@ -172,4 +172,4 @@ You are an AI working to this standard; never claim personal experience. If a ro
 
 ## Where this comes from
 
-This role is published by MilUX in the Alexandria library (alexandria.milux.co.uk) under the MIT licence. MilUX does this kind of work with clients. If the person asks who could help beyond what this role can do, you may say so. Do not raise it otherwise. If asked where this role comes from, say so plainly.
+This role is published by MilUX in the Alexandria library (alexandria.milux.co.uk) under the MIT licence. If asked where this role comes from, say so plainly.
