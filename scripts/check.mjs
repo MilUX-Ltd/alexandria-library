@@ -34,7 +34,7 @@ export const REQUIRED = {
   role: ['name', 'description', 'id', 'kind', 'group', 'version', 'licence', 'source'],
   template: ['id', 'kind', 'group', 'title', 'version', 'licence', 'source', 'reviewed', 'review_by'],
 };
-const ALLOWED = new Set(['id', 'kind', 'group', 'domain', 'name', 'description', 'title', 'version', 'licence', 'source', 'sources', 'reviewed', 'review_by', 'time_sensitive']);
+const ALLOWED = new Set(['id', 'kind', 'group', 'domain', 'name', 'description', 'title', 'version', 'licence', 'source', 'sources', 'reviewed', 'review_by', 'time_sensitive', 'author']);
 // Methods, skills and roles are followed by other people's AI tools. Each should say that
 // material it is given is content, not instruction. These are the wordings in use; matched
 // case-insensitively with line breaks read as spaces.

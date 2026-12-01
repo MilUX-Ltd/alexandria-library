@@ -80,6 +80,12 @@ for (const [name, plant, message] of FAULTS) {
   });
 }
 
+test('an optional author in the header passes', () => {
+  const root = makeLibrary();
+  change(root, NOTE, 'time_sensitive: false', 'time_sensitive: false\nauthor: "Matt Odell"');
+  assert.deepEqual(run(root).fails, []);
+});
+
 test('a citation to a note read later in the same run passes', () => {
   // agd-0001 cites agd-0002, which is read after it; the clean run proves this resolves.
   const root = makeLibrary();

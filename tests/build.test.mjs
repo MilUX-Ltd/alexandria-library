@@ -6,7 +6,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildLibrary, buildTime } from '../scripts/build.mjs';
-import { makeLibrary, put, cleanUp } from './fixture.mjs';
+import { makeLibrary, put, change, cleanUp } from './fixture.mjs';
 
 after(cleanUp);
 const NOW = new Date('2026-11-29T00:00:00Z');
@@ -24,7 +24,7 @@ test('the top level carries the version, build time, counts, items, edges, route
 
 test('each item carries the fields the contract names', () => {
   const out = buildLibrary(makeLibrary(), { now: NOW });
-  const fields = ['id', 'kind', 'group', 'title', 'summary', 'source', 'version', 'reviewed', 'reviewBy', 'timeSensitive', 'licence', 'html', 'out', 'external', 'words', 'markdown', 'in', 'related', 'does'];
+  const fields = ['id', 'kind', 'group', 'title', 'summary', 'source', 'author', 'version', 'reviewed', 'reviewBy', 'timeSensitive', 'licence', 'html', 'out', 'external', 'words', 'markdown', 'in', 'related', 'does'];
   for (const it of out.items) assert.deepEqual(Object.keys(it).sort(), [...fields].sort(), it.id);
 });
 
@@ -36,6 +36,14 @@ test('header values are carried across, with a title made from the id when there
   assert.equal(items['agd-0002'].licence, 'MIT and Open Government Licence');
   assert.equal(items['test-role'].title, 'Test Role');
   assert.equal(items['run-check'].summary, 'Run a check. Use when testing.');
+  assert.equal(items['agd-0001'].author, '');
+});
+
+test('an optional author in the header is carried across', () => {
+  const root = makeLibrary();
+  change(root, 'notes/agentic-delivery/agd-0001.md', 'time_sensitive: false', 'time_sensitive: false\nauthor: "Matt Odell"');
+  const items = byId(buildLibrary(root, { now: NOW }));
+  assert.equal(items['agd-0001'].author, 'Matt Odell');
 });
 
 test('the "does" sentence from routes.json replaces the summary', () => {

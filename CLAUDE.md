@@ -42,6 +42,7 @@ Every item starts with a header between two `---` lines. Values sit on one line.
 | `reviewed` | notes, methods, templates | Date last checked, `YYYY-MM-DD` |
 | `review_by` | notes, methods, templates | Date by which it must be checked again; after `reviewed` |
 | `time_sensitive` | optional | `true` when the item rests on a law, standard or supplier's terms that change |
+| `author` | optional | The named author of an item written in the first person, so "I" has an owner |
 
 No other field is allowed. `scripts/check.mjs` enforces all of this.
 

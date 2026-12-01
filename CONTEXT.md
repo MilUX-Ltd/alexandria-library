@@ -51,6 +51,7 @@ Each item:
 | `summary` | The header's `description`, or the first paragraph of the text; replaced by the `does` sentence from `routes.json` when there is one |
 | `does` | One sentence saying what the item does |
 | `source`, `version` | From the header |
+| `author` | The header's optional `author`, for an item written in the first person; empty when absent |
 | `reviewed`, `reviewBy` | From the header's `reviewed` and `review_by`; empty when absent |
 | `timeSensitive` | `true` when the header says so |
 | `licence` | A label: `MIT`, or `MIT and Open Government Licence` |

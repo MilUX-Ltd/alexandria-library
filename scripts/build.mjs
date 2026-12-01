@@ -28,7 +28,7 @@ export function buildLibrary(root = ROOT, { now } = {}) {
       id: f.id, kind: f.kind, group: fm.group || '',
       title: fm.title || titleCase(f.id),
       summary: fm.description || '',
-      source: fm.source || '', version: String(fm.version || ''),
+      source: fm.source || '', author: fm.author || '', version: String(fm.version || ''),
       reviewed: fm.reviewed || '', reviewBy: fm.review_by || '',
       timeSensitive: String(fm.time_sensitive) === 'true',
       licence: licenceLabel(fm.licence), body,
