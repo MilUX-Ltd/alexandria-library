@@ -176,7 +176,7 @@ Add a row whenever: a use is approved with conditions; a red is resolved; the mo
 
 **Rules for writing it.**
 - 150 to 250 words.
-- Lead with what the customer gets and the safeguards, not the technology. In a US experiment, the word "AI" on its own lowered purchase intention, especially for high-risk products.
+- Lead with what the customer gets and the safeguards, not the technology. In a US experiment (Cicek, Gursoy and Lu, Journal of Hospitality Marketing and Management, 2024, DOI 10.1080/19368623.2024.2368040), the word "AI" on its own lowered purchase intention, especially for high-risk products.
 - Use the headings below (modelled on the government's Algorithmic Transparency Recording Standard).
 - Every claim must be true today. If a safeguard is planned, leave it out until it exists.
 - Publish it on the website and link it from the privacy notice. Review it whenever a use changes, and at least every six months.
