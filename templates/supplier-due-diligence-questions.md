@@ -165,5 +165,5 @@ Questions marked **Must** are must-haves for any personal or client-confidential
 
 - Do not accept a sales deck as an answer. Ask for the clause or the help-centre page, and record its date.
 - Vendor terms and plan names change fast. Re-read the page rather than relying on last quarter's answer.
-- If the supplier cannot confirm the product is compliant, ICO guidance suggests choosing a different product.
+- If the supplier cannot confirm the product is compliant, choose a different product: UK GDPR Article 28(1) allows only processors that give sufficient guarantees.
 - Smaller AI tools bought by one team (transcription, note-takers, browser add-ons) need this as much as the big platforms. They are where shadow AI usually starts.

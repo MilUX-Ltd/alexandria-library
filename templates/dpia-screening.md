@@ -3,7 +3,7 @@ id: dpia-screening
 kind: template
 group: "Using AI safely"
 title: "DPIA screening for AI uses"
-version: "0.1.1"
+version: "0.1.2"
 licence: "MIT"
 source: "MilUX's own practice. Drawn up for its AI enablement work with small and mid-sized firms and rewritten for a firm to use on its own."
 sources:
@@ -11,8 +11,8 @@ sources:
   - "ICO guidance on data protection impact assessments"
   - "Data (Use and Access) Act 2025"
   - "UK GDPR Articles 22A to 22D and Article 35"
-reviewed: 2026-11-29
-review_by: 2027-05-28
+reviewed: 2026-12-01
+review_by: 2027-12-01
 time_sensitive: true
 ---
 
@@ -38,7 +38,7 @@ Use this to decide whether a new AI use needs a full data protection impact asse
 
 This screening is about personal data. It does not decide whether other restricted material may go into an AI tool. If the use would involve any of these, stop and get a written position first:
 
-- **Classified or contract-marked material** (OFFICIAL-SENSITIVE or above, or anything your contract restricts): ask your customer's security authority.
+- **Classified or contract-marked material** (anything marked OFFICIAL-SENSITIVE, anything at SECRET or above, or anything your contract restricts): ask your customer's security authority.
 - **Export controlled technology or technical data:** ask whoever holds export control in your firm, and take advice if nobody does.
 
 Come back to this screening only for the personal data in a use that has cleared both.
