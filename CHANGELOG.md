@@ -4,6 +4,7 @@ Each release of the library is listed here, newest first. Each item also carries
 
 ## Unreleased
 
+- `agd-0033`, a retrospective from September 2026, now ends with where things stand in December 2026. Source lines for `agd-0033`, `cas-0006`, `cas-0015` and `pdd-0032` now say only what each rests on.
 - Source lines now say only what each item rests on: 38 items no longer describe what was left out of them. Two of them corrected: `dfp-0036` cites the 2022 talk and blog post it comes from, and `pdd-0025` credits the team that developed Scenes.
 - Wording in 11 notes made general where it could point to a particular organisation, programme or person, with the argument of each note unchanged (`agd-0023`, `dfp-0002`, `dfp-0003`, `dfp-0026`, `dfp-0027`, `dfp-0034`, `dfp-0038`, `dst-0014`, `pdd-0019`, `pdd-0024`, `pdd-0025`).
 - `dfp-0034` names the illusion of explanatory depth (Rozenblit and Keil) and no longer attributes the phrase to Adler; `agd-0023` uses Mollick's centaur as he defines it.
