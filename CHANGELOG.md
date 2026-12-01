@@ -4,6 +4,8 @@ Each release of the library is listed here, newest first. Each item also carries
 
 ## Unreleased
 
+- Eight engineering skills are withdrawn from the library; the notes on agentic delivery keep the reasoning behind them. The library now holds 180 items. Routes that used them point to the remaining items.
+- The ethics check and the supplier due diligence questions keep their questions, decision log and statement template, without a scoring rubric. `ins-0075` describes what its weekly research batch is for, without the procedure.
 - Five delivery-flow items name and credit the Kanban Method and Kanban University's review cadences and point the reader to that training for how to run each review, instead of setting the cadences out: `ops-review-pack`, `risk-review-pack`, `flow-review-pack`, `replenishment-prep` and the `delivery-manager` role. MilUX's own evidence work in each is unchanged. `ins-0017` drops a maturity claim.
 - `agd-0033`, a retrospective from September 2026, now ends with where things stand in December 2026. Source lines for `agd-0033`, `cas-0006`, `cas-0015` and `pdd-0032` now say only what each rests on.
 - Source lines now say only what each item rests on: 38 items no longer describe what was left out of them. Two of them corrected: `dfp-0036` cites the 2022 talk and blog post it comes from, and `pdd-0025` credits the team that developed Scenes.
