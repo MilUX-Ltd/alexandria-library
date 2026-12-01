@@ -2,7 +2,9 @@
 
 Each release of the library is listed here, newest first. Each item also carries its own version and review date.
 
-## Unreleased
+## 0.3.0 (1 December 2026)
+
+The library holds 180 items: 118 notes, 20 methods, 12 skills, 26 roles and 4 templates. A minor release: eight items are withdrawn and the data file gains the `author` field.
 
 - Eleven notes written in the first person name their author, Matt Odell.
 - An optional `author` header field names the author of an item written in the first person. The data file carries it as `author` (a new field, so a minor change).
