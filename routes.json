@@ -1,15 +1,7 @@
 {
   "_about": "Common jobs and the items to use for each, in order.",
   "skillOrder": [
-    "new-software-build",
-    "intake-classification",
-    "architecture-discovery",
-    "plan-technical-setup",
     "draft-compliance-artefacts",
-    "author-spec",
-    "pre-uat-review",
-    "run-uat",
-    "flow-review",
     "incident-response"
   ],
   "routes": [
@@ -17,22 +9,15 @@
       "id": "start",
       "name": "You are starting a build with AI agents",
       "steps": [
-        "agd-0001",
-        "new-software-build",
-        "intake-classification",
-        "architecture-discovery",
-        "plan-technical-setup"
+        "agd-0001"
       ]
     },
     {
       "id": "accept",
       "name": "Work has been built and needs accepting",
       "steps": [
-        "author-spec",
         "agd-0028",
-        "pre-uat-review",
-        "agd-0029",
-        "run-uat"
+        "agd-0029"
       ]
     },
     {
@@ -102,7 +87,7 @@
         "dfp-0007",
         "dfp-0010",
         "dfp-0039",
-        "flow-review"
+        "flow-review-pack"
       ]
     },
     {
@@ -153,15 +138,7 @@
     "ins-0075": "Designs a weekly research batch from the conversations your organisation already has, starting with the basis for using each source.",
     "ins-0076": "Sets up commissioned research in the week before the first session: who controls the data, consent, tools and close-out.",
     "ins-0078": "Reviews a contract clause by clause, gives an indicative IR35 read, and lists the points to raise before signing.",
-    "new-software-build": "Checks the work has a home, the records have been read and the preflight passes, before any code is written.",
-    "intake-classification": "Classifies the data the work will touch and decides whether cloud AI agents may build it at all.",
-    "architecture-discovery": "Runs the architecture questions as an interview and writes the decision records and the go or no-go.",
-    "plan-technical-setup": "Turns the decided architecture into the ordered list of accounts, hosting and security tasks to do before building.",
     "draft-compliance-artefacts": "Drafts the privacy policy lines and the data protection assessment rows that the architecture implies.",
-    "author-spec": "Writes the spec for one piece of work and commits its acceptance tests, failing, before the build starts.",
-    "pre-uat-review": "Reviews the built diff against the spec in a fixed order and posts a verdict before acceptance.",
-    "run-uat": "Assembles the acceptance checklist, guides the session and records the outcome. The person accepting makes every call.",
-    "flow-review": "Computes cycle time, queue time and first-time-pass rates from the board's history and writes the monthly review.",
     "incident-response": "Runs triage, containment and the notification drafts in order. It drafts everything and sends nothing.",
     "user-researcher": "Acts as a head of user research: plans the research, sets the standards and reads the evidence.",
     "security-architect": "Acts as a principal security architect: reviews the design and names the risks and the controls.",

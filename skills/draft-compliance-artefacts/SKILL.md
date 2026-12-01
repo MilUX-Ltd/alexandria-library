@@ -1,12 +1,14 @@
 ---
 name: draft-compliance-artefacts
-description: "Turn a decided set of sub-processors and data flows into the compliance artefacts the architecture implies, the privacy policy lines, cookie-notice entries and the processor table of the data protection impact assessment. Use after the architecture is settled or after plan-technical-setup has fixed the sub-processor list, or when someone says \"we added a processor\" or asks what a new service changes in the privacy notice or the DPIA. It drafts for the owner's review; it does not publish. Written for UK data protection law."
+description: "Turn a decided set of sub-processors and data flows into the compliance artefacts the architecture implies, the privacy policy lines, cookie-notice entries and the processor table of the data protection impact assessment. Use after the architecture is settled and the sub-processor list is fixed, or when someone says \"we added a processor\" or asks what a new service changes in the privacy notice or the DPIA. It drafts for the owner's review; it does not publish. Written for UK data protection law."
 id: draft-compliance-artefacts
 kind: skill
 group: "Agentic Engineering"
-version: "1.0.2"
+version: "1.0.3"
 licence: "MIT"
 source: "MilUX's agentic engineering practice"
+reviewed: 2026-12-01
+review_by: 2027-12-01
 ---
 
 # Draft compliance artefacts
@@ -25,7 +27,7 @@ Three rules decide what this skill writes, and where:
 
 ## Inputs
 
-The output of the architecture step and, where it has run, of `plan-technical-setup`:
+The output of the architecture step and, where it has been done, of the technical set-up planning:
 
 - The sub-processor list: every third-party service, its role, and the personal data it touches.
 - The data-flow and classification picture: what data enters, where it flows, the lawful basis, retention.
