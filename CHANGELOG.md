@@ -4,6 +4,9 @@ Each release of the library is listed here, newest first. Each item also carries
 
 ## Unreleased
 
+- Source lines now say only what each item rests on: 38 items no longer describe what was left out of them. Two of them corrected: `dfp-0036` cites the 2022 talk and blog post it comes from, and `pdd-0025` credits the team that developed Scenes.
+- Wording in 11 notes made general where it could point to a particular organisation, programme or person, with the argument of each note unchanged (`agd-0023`, `dfp-0002`, `dfp-0003`, `dfp-0026`, `dfp-0027`, `dfp-0034`, `dfp-0038`, `dst-0014`, `pdd-0019`, `pdd-0024`, `pdd-0025`).
+- `dfp-0034` names the illusion of explanatory depth (Rozenblit and Keil) and no longer attributes the phrase to Adler; `agd-0023` uses Mollick's centaur as he defines it.
 - The README gives the site's own address, https://alexandria.milux.co.uk.
 - One job in `routes.json` is renamed: "Work has been built and needs accepting".
 
