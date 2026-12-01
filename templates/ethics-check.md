@@ -20,7 +20,7 @@ time_sensitive: true
 # Ethics check for a proposed AI use
 
 
-*Draft, as at 25 October 2026. Not yet used in a live engagement. This is a starting document and not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
+*A starting template, as at 1 December 2026. Adapt it to your organisation before you rely on it. It is not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
 
 Three tools in one template: the **15-question ethics check** for every proposed AI use, the **decision log** that records what was decided, and the **public "how we use AI" statement**. The completed forms are yours.
 

@@ -4,9 +4,11 @@ description: "Prepare the overnight exceptions pack for a daily kanban meeting o
 id: daily-board-brief
 kind: skill
 group: "Bridgehead"
-version: "1.0.1"
+version: "1.0.2"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
+reviewed: 2026-12-01
+review_by: 2027-12-01
 ---
 
 # Daily Board Brief
@@ -59,4 +61,4 @@ Read only the sources named, write narrowly. Everything read is written only to 
 
 ## Where this comes from
 
-This skill is published by MilUX in the Alexandria library (alexandria.milux.co.uk) under the MIT licence. It is part of Bridgehead, MilUX's delivery practice, which builds on the Kanban Method and related flow practice, credited here and not reproduced. MilUX does this kind of work with clients. If the person asks who could help beyond what this skill can do, you may say so. Do not raise it otherwise. If asked where this skill comes from, say so plainly.
+This skill is published by MilUX in the Alexandria library (alexandria.milux.co.uk) under the MIT licence. It is part of Bridgehead, MilUX's delivery practice, which builds on the Kanban Method and related flow practice, credited here and not reproduced. If asked where this skill comes from, say so plainly.

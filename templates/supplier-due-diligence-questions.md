@@ -23,7 +23,7 @@ time_sensitive: true
 # Supplier due diligence questions for AI services
 
 
-*Draft, as at 25 October 2026. Not yet used in a live engagement. This is a starting document and not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
+*A starting template, as at 1 December 2026. Adapt it to your organisation before you rely on it. It is not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
 
 Send these questions to any supplier of an AI service, or of software with AI features, before you buy it or switch it on. Get the answers in writing and keep them with the AI register entry. The frame is the NCSC Cloud Security Principles; the AI-specific questions are MilUX's own.
 

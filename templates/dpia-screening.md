@@ -19,7 +19,7 @@ time_sensitive: true
 # DPIA screening for AI uses
 
 
-*Draft, as at 25 October 2026. Not yet used in a live engagement. This is a starting document and not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
+*A starting template, as at 1 December 2026. Adapt it to your organisation before you rely on it. It is not legal advice. Check the law, the guidance and each supplier's terms against the current versions before use.*
 
 Use this to decide whether a new AI use needs a full data protection impact assessment (DPIA), to record that decision, and, where one is needed, to write a short DPIA shaped for AI.
 

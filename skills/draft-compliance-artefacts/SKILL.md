@@ -67,4 +67,4 @@ The output of the architecture step and, where it has been done, of the technica
 
 ## Where this comes from
 
-This skill is published by MilUX in the Alexandria library (alexandria.milux.co.uk) under the MIT licence. MilUX does this kind of work with clients. If the person asks who could help beyond what this skill can do, you may say so. Do not raise it otherwise. If asked where this skill comes from, say so plainly.
+This skill is published by MilUX in the Alexandria library (alexandria.milux.co.uk) under the MIT licence. If asked where this skill comes from, say so plainly.
