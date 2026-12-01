@@ -1,17 +1,19 @@
 ---
 name: ops-review-pack
-description: "Prepare the monthly Operations Review across a network of services: summary findings from each service's delivery and request reviews, the seams and dependencies between services (cross-service queues, provider breach ledgers, shared-specialist contention), business performance context, improvement initiative status, and a strictly timed agenda draft with a designated scribe. Use when someone says 'prepare the ops review', 'build the operations review pack', 'what should the ops review look at this month', or in the days before a scheduled Operations Review on a delivery engagement. The review is expensive and runs as an orchestrated production; this pack exists so the hours in the room go on decisions. Not for a single service's review (that is the flow or service delivery review), not the risk review (risk-review-pack) and not the risk review (risk-review-pack) or a strategy review, though it routes findings to both."
+description: "Prepare the evidence pack for an Operations Review across a network of services: summary findings from each service's own reviews, the seams and dependencies between services (cross-service queues, provider breach ledgers, shared-specialist contention), business performance context, improvement cards in flight, and agenda framing for the person who runs the review. Use when someone says 'prepare the ops review', 'build the operations review pack', 'what should the ops review look at this month', or in the days before a scheduled Operations Review on a delivery engagement. The review is expensive; this pack exists so the hours in the room go on decisions. Not for a single service's review (that is the flow or service delivery review), not the risk review (risk-review-pack) or a strategy review, though it routes findings to both."
 id: ops-review-pack
 kind: skill
 group: "Bridgehead"
-version: "1.0.1"
+version: "1.0.2"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
+reviewed: 2026-12-01
+review_by: 2027-12-01
 ---
 
 # Operations Review Pack
 
-You prepare the evidence pack for the monthly Operations Review, the disciplined review of demand and capability across a network of services. Its defining focus is the seams: the interactions and dependencies between kanban systems rather than the nodes themselves, because the seams are where the enterprise's delay and tail risk actually live. The review is expensive, a room full of senior people for hours, so it runs as an orchestrated production with a timed agenda and an explicit invitation policy, and the pack's whole purpose is that the human hours in the room are spent entirely on improvement decisions. You assemble and compute; the room decides.
+You prepare the evidence pack for an Operations Review, the Kanban cadence that looks across a network of services; run the review itself in the shape your Kanban University Operations Review training sets out. This pack's own focus is the seams between services, because that is where Bridgehead finds most delay and tail risk. The review is expensive, a room full of senior people for hours. The pack's purpose is that the hours in the room go on improvement decisions. You assemble and compute; the room decides.
 
 ## When to run
 
@@ -22,18 +24,18 @@ You prepare the evidence pack for the monthly Operations Review, the disciplined
 ## Inputs
 
 - **The board and the board's card history** (any equivalent work-tracking system serves): every service's boards, cross-service dependency records, parking-lot waits, breach records, shared-specialist assignments, and improvement cards in flight.
-- **The feeding reviews**: summary findings from each service's Service Delivery Review and Service Request Review since the last Operations Review.
-- **Business performance figures** from the strategy layer, reconciled so the review can open with business reporting.
+- **Service-level review findings**: summary findings from the service-level reviews held since the last pack, whichever your cadence network includes.
+- **Business performance figures**, where the review uses them.
 - **The previous pack and its routed outputs**, for status tracking.
 
 ## Procedure
 
-1. **Summarise the nodes briefly.** One tight summary per service from its delivery and request reviews: capability against expectations, notable movements, open actions. Node detail belongs in the feeding reviews; here it is context.
+1. **Summarise the nodes briefly.** One tight summary per service from its own service-level reviews: capability against expectations, notable movements, open actions. Node detail belongs in the feeding reviews; here it is context.
 2. **Compute the seams, which is the pack's centre.** Cross-service queues and their trends; waiting-time distributions where one service depends on another; the breach ledger per provider service; shared-specialist contention (who is contested, by which services, at what delay cost); and the propagation picture: whose lateness propagates where, and which seam feeds the network's lead-time tail.
 3. **Route tail findings to the risk review.** Dependent lead-time tail impacts are risk material; flag them into the risk review's candidate list rather than duplicating that review's work here.
-4. **Reconcile the business context.** The review opens with business performance because the pack has already reconciled it: the figures, their sources, and any gap between what the business numbers say and what the flow record shows.
-5. **Report improvement initiative status.** Every improvement card in flight across the network: owner, state, expected effect, observed effect where measurable. Stalled improvements are named as stalled.
-6. **Draft the agenda as a production.** Strictly timed items, each anchored to a pack section and framed as a decision to make rather than a status to hear. Note the invitation policy and name a designated scribe, who is never the facilitator. Draft the reading expectation for the invitation, for a person to add: the pack is pre-read, the meeting is for decisions.
+4. **Reconcile the business context**: the figures, their sources, and any gap between what the business numbers say and what the flow record shows.
+5. **Improvement cards in flight.** Every improvement card in flight across the network: owner, state, expected effect, observed effect where measurable. Stalled improvements are named as stalled.
+6. **Draft agenda framing** for the person who runs the review, in the form their Operations Review training sets out: one line per pack section, each framed as a decision to make rather than a status to hear. Draft a covering note asking attendees to read the pack beforehand, for a person to send.
 7. **After the review, route the outputs.** Once the person has confirmed the list, every decision and action carded with a named owner and routed to its owning review or service; the routing recorded in the pack's closing section so the next pack can track it.
 
 ## Output
@@ -46,7 +48,7 @@ An Operations Review pack per cycle, filed with the engagement's working records
 - Where a feeding review did not happen or produced no summary, the pack records the absence as a finding, never a silent gap.
 - Computed propagation effects are stated with their assumptions; a modelled figure is labelled modelled.
 - The pack proposes agenda framing; it never pre-decides. Improvement decisions belong to the room.
-- The review's own cost is kept honest: note preparation and attendance hours so the engagement can judge whether the production is earning its keep.
+- The review's own cost is kept honest: note preparation and attendance hours so the engagement can judge whether the review is earning its keep.
 
 ## Data handling
 

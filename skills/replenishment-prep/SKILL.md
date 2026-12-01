@@ -4,9 +4,11 @@ description: "Prepare any replenishment-shaped meeting (team replenishment, cros
 id: replenishment-prep
 kind: skill
 group: "Bridgehead"
-version: "1.0.1"
+version: "1.0.2"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
+reviewed: 2026-12-01
+review_by: 2027-12-01
 ---
 
 # Replenishment Prep
@@ -20,7 +22,7 @@ On the meeting's cadence, prepared the working day before. Where the board signa
 ## Inputs
 
 - **The board and the board's card history.** The backlog or options column with card ages and last-activity dates, current WIP against limits per column and per class, throughput history, lead-time history where a commitment point exists, card links (dependencies), desired dates with provenance, and class-of-service markers. Equivalent data in a client's tooling serves.
-- **The relevant policies**: staleness and discard rules, triage policy (now, later, never, and any guillotine), class-of-service definitions and caps, readiness or entry criteria, and the capacity allocation if one exists.
+- **The relevant policies**: staleness and discard rules, triage policy (its categories, and any guillotine rule), class-of-service definitions and caps, readiness or entry criteria, and the capacity allocation if one exists.
 - **Supporting notes** where the candidates tie to engagement or initiative pages.
 
 ## Procedure

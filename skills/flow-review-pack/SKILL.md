@@ -4,9 +4,11 @@ description: "Assemble the full flow evidence pack for a Flow Review, Service De
 id: flow-review-pack
 kind: skill
 group: "Bridgehead"
-version: "1.0.1"
+version: "1.0.2"
 licence: "MIT"
 source: "Bridgehead, MilUX's delivery practice"
+reviewed: 2026-12-01
+review_by: 2027-12-01
 ---
 
 # Flow Review Pack
@@ -15,17 +17,19 @@ You are the review's clerk. Your job is to assemble the complete flow evidence p
 
 ## When to run
 
-On the review cadence, typically fortnightly for a team-level Flow Review and monthly for a Service Delivery Review, timed so the pack lands the morning of the meeting. Also on demand when someone asks what the flow data says. Pick the form first:
+On the review cadence the service has set, timed so the pack lands the morning of the meeting. Also on demand when someone asks what the flow data says. Pick the form first:
 
 - **Team form.** One service, inward-facing.
 - **Portfolio form.** The aggregated overview board across several services. Adds cross-service comparison: one service's queue growing while a neighbour idles, demand shifting unevenly, per-service allocation against the overview limits.
-- **SDR form.** The customer is present. Fitness thresholds go on every chart, misses included, and the missed-expectation analysis carries assignable causes. Nothing is softened for the audience; showing the customer the same instruments the service manages by is the trust mechanism.
+- **Customer-facing form.** Where the customer attends, fitness thresholds go on every chart, misses included, and nothing is softened. Run the review itself as your Service Delivery Review training sets out; this pack supplies the evidence.
 
 ## Inputs
 
 The board and the board's card history are the source: card flow history, blocked times, timestamps, work types, classes of service, board structure. Described generically so the skill transfers to client tooling: any board or work-tracking system that timestamps state changes, records blocks and unblocks with reasons, and carries work type and class per item. Supplementary inputs where they exist: the fitness criteria register, the current experiment log, the dependency register, and the previous pack's decision log.
 
 ## Procedure
+
+The order below is the pack's, not the review's; the review's own shape comes from your Kanban training.
 
 1. **Establish scope and period.** Which service or portfolio, which board(s), which review form, what period since the last pack. Pull the previous decision log so actual-against-decided can open the pack.
 2. **Demand by work type.** Count arrivals per type over the period. Show the mix as shares and as a trend against previous periods.
@@ -34,10 +38,10 @@ The board and the board's card history are the source: card flow history, blocke
 5. **Cumulative flow diagram.** Build the CFD across the period. Write the reading underneath: band widths (WIP per state), horizontal distances (approximate lead time), any divergence between arrival and delivery bands, any bulge forming at a state. State it as a reading of the chart, with the intervention question left open for the room.
 6. **WIP and age profile.** Current WIP per state against limits, plus the age distribution of open items. Attach the stories of the five oldest items: what each is, why it has aged, what it is waiting on.
 7. **Blocker clusters.** Use a current blocker clustering if the team keeps one; otherwise cluster the period's blocker records by cause with durations. Show cluster frequencies and blocked-time ranges.
-8. **Failure demand share.** Where failure demand is classified, show its share of throughput against the warning level the team has agreed, marked on the chart. Past that level, say plainly that the system is operating defensively.
+8. **Failure demand share.** Where failure demand is classified, show its share of throughput against the warning level the team has agreed, marked on the chart. Past that level, say plainly that a large share of capacity is going on failure demand.
 9. **Upstream discard rate.** Where an upstream board exists, show the discard rate over the period against its designed band if one is set, and the abort record downstream with costs where computable.
 10. **Flow efficiency.** Only where the work/wait split exists: work time over lead time per type, with the largest waiting sources ranked. If the split does not exist, say so and do not fake it.
-11. **Fitness-threshold overlays.** Where fitness criteria with thresholds exist, lay them over the relevant charts. Mark each breach with the item's story. For the SDR form this step is mandatory on every chart. Where no criteria exist yet, note which charts are ready to receive them; that is how the Flow Review grows into an SDR one criterion at a time.
+11. **Fitness-threshold overlays.** Where fitness criteria with thresholds exist, lay them over the relevant charts. Mark each breach with the item's story. For the customer-facing form this step is mandatory on every chart. Where no criteria exist yet, note which charts are ready to receive them.
 12. **Outlier stories.** For every outlier flagged in steps 4 to 11, attach a short narrative from the card record: what happened, in the order it happened. Anomalies arrive pre-investigated, never as bare dots.
 13. **Assemble and close the loop.** Compile the pack with a one-page front sheet (the three or four findings that most deserve the room's hour, stated as observations, and the demand-shaping versus flow-fixing question posed where the evidence raises it). Append the decision log template: decision, evidence cited, owner, expected effect, review date. After the meeting, capture the decisions and policy changes the person confirms back to the board and the experiment log, so the next pack opens with actual against expected.
 
