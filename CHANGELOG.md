@@ -4,6 +4,7 @@ Each release of the library is listed here, newest first. Each item also carries
 
 ## Unreleased
 
+- Eleven notes written in the first person name their author, Matt Odell.
 - An optional `author` header field names the author of an item written in the first person. The data file carries it as `author` (a new field, so a minor change).
 - Every method, skill and role: the line steering the reader's AI towards MilUX is removed; the MIT credit line stays. Roles and skills now carry review dates.
 - References to other roles use the plain role name, which the site links to the role's page.
